@@ -8,6 +8,13 @@
       "when": 1756765404963,
       "tag": "0000_typical_sprite",
       "breakpoints": true
+    },
+    {
+      "idx": 1,
+      "version": "7",
+      "when": 1757258496229,
+      "tag": "0001_open_la_nuit",
+      "breakpoints": true
     }
   ]
 }
