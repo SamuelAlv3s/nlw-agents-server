@@ -15,6 +15,13 @@
       "when": 1757258496229,
       "tag": "0001_open_la_nuit",
       "breakpoints": true
+    },
+    {
+      "idx": 2,
+      "version": "7",
+      "when": 1758324914438,
+      "tag": "0002_fuzzy_switch",
+      "breakpoints": true
     }
   ]
 }
